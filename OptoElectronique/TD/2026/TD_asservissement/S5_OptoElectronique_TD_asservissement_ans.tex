@@ -199,11 +199,11 @@ $$H(j \omega) = \frac{10^7}{1 + 10^7 \times 10^{-4}} = \frac{10^7}{1001} \approx
 \medskip
 \textbf{Question 5}
 
-$$H = \frac{1}{1 + K_B}$$
+$$H = \frac{K_A}{1 + K_B K_A}$$
 
-Lorsque $K_A K_B >> 1$ (i.e. $K_B \to \infty$) , $H \to \frac{1}{K_B}$
+Lorsque $K_A K_B >> 1$, $H \to \frac{1}{K_B}$
 
-Lorsque $K_A K_B << 1$ (i.e. $K_B \to 0$), $H \to K_A$
+Lorsque $K_A K_B << 1$, $H \to K_A$
 
 
 \newpage
@@ -333,15 +333,14 @@ $$H(j \omega) = \frac{K_A}{1 + K_A K_B} \cdot \frac{1 + T_B j \omega}{1 + \frac{
 
 
 
-
 \begin{enumerate}
+	\item Donnez l'expression du gain statique de ce système dans les deux conditions précédentes.
+	\item Donnez l'expression du rapport de la constante de temps du système bouclé sur celle du système A dans les deux conditions précédentes.
 	\item Tracez le gain de cette fonction de transfert dans les deux conditions suivantes :
 	\begin{itemize}
 		\item $K_A K_B > 1$
 		\item $K_A K_B < 1$		
 	\end{itemize}
-	\item Donnez également l'expression du gain statique de ce système dans les deux conditions précédentes.
-	\item Donnez également l'expression du rapport de la constante de temps du système bouclé sur celle du système A dans les deux conditions précédentes.
 \end{enumerate}
 
 %%%%%%%%%%%%%%%%%%%%%%
@@ -350,18 +349,6 @@ $$H(j \omega) = \frac{K_A}{1 + K_A K_B} \cdot \frac{1 + T_B j \omega}{1 + \frac{
 %%%%%%%%%%%%%%%%%%%%%%
 \medskip
 \textbf{Question 1}
-
-\begin{center}
-	\includegraphics[width=0.5\textwidth]{images/A_0_B_1_bode_comp.png}
-	
-	Comparaison du diagramme de Bode en gain en fonction du produit des paramètres $K_A$ et $K_B$
-\end{center}
-
-\noindent\hrulefill
-
-%%%%%%%%%%%%%%%%%%%%%%
-\medskip
-\textbf{Question 2}
 
 On trouve : $$H_0 = \frac{K_A}{1 + K_A K_B}$$
 
@@ -374,14 +361,46 @@ Si $K_A K_B << 1$ alors $H_0 \to K_A$
 
 %%%%%%%%%%%%%%%%%%%%%%
 \medskip
-\textbf{Question 3}
+\textbf{Question 2}
 
 
 On trouve : $$R = \frac{\frac{T_B}{1 + K_A K_B}}{T_B} = \frac{1}{1 + K_A K_B}$$
 
-Si $K_A K_B >> 1$ alors $R \to \frac{1}{K_A K_B} \to 0$
+Si $K_A K_B >> 1$ alors $R \to \frac{1}{K_A K_B} \to 0$ donc $T_1 < T_B$ (où $T_1$ est le temps caractéristique de la partie passe-bas du système).
 
 Si $K_A K_B << 1$ alors $R \to 1$
+
+
+\noindent\hrulefill
+
+%%%%%%%%%%%%%%%%%%%%%%
+\medskip
+\textbf{Question 3}
+
+\begin{center}
+	\includegraphics[width=0.5\textwidth]{images/A_0_B_1_bode_comp.png}
+	
+	Comparaison du diagramme de Bode en gain en fonction du produit des paramètres $K_A$ et $K_B$
+\end{center}
+
+
+Si \textbf{$K_A K_B >> 1$} :  $H_0 \to 1/K_B$ et $T_1 < T_B$
+
+Pour $\omega \to 0$, $H(j\omega) \to H_0$
+
+Pour $\omega \to +\infty$, $H(j\omega) \to K_A$
+
+
+\medskip
+
+
+Si \textbf{$K_A K_B << 1$} :  $H_0 \to K_A$ et $T_1 \to T_B$
+
+Pour $\omega \to 0$, $H(j\omega) \to K_A$
+
+Pour $\omega \to +\infty$, $H(j\omega) \to K_A$
+
+
 
 %%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%
